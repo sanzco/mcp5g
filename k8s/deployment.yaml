@@ -79,4 +79,4 @@ metadata:
 type: Opaque
 stringData:
   # Replace with a long random value before applying in production
-  token: "f56d1c78-f141-4740-bba9-4e9ab654ea48"
+  token: "f56d1c78-f141-4740-bba9-4e9ab654433"
